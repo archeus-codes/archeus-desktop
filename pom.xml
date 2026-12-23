@@ -65,7 +65,7 @@
     <maven.surefire.version>3.6.1</maven.surefire.version>
     <atlantafx.version>3.0.0</atlantafx.version>
     <ikonli.version>12.4.0</ikonli.version>
-    <javafx.version>27.0.1</javafx.version>
+    <javafx.version>27.0.1.1</javafx.version>
     <javafx.maven.plugin.version>0.0.8</javafx.maven.plugin.version>
     <jacoco.version>0.8.16</jacoco.version>
     <maven.shade.plugin.version>3.6.2</maven.shade.plugin.version>
